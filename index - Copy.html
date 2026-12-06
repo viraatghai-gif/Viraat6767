@@ -1,0 +1,604 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ClearEarth — Understanding &amp; Stopping Pollution</title>
+  <meta
+    name="description"
+    content="An interactive guide to understanding what causes pollution, why stopping it is essential for health and ecosystems, and practical ways everyone can help."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="ClearEarth Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" width="28" height="28" fill="none">
+            <circle cx="16" cy="16" r="14" stroke="currentColor" stroke-width="2.2" />
+            <path
+              d="M9 19c3.5-6.5 9.5-9 14-9-1 6-4.5 11.5-11 12.5-1.5.2-2.6-.9-3-3.5Z"
+              fill="currentColor"
+              fill-opacity="0.2"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linejoin="round"
+            />
+            <path d="M9 22c2.5-2.5 5.5-4.5 9.5-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+          </svg>
+        </span>
+        <span class="brand-name">ClearEarth</span>
+      </a>
+
+      <button
+        class="nav-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="primary-nav"
+        aria-label="Toggle navigation menu"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary">
+        <a href="#causes">Causes</a>
+        <a href="#why-it-matters">Why Stop Pollution</a>
+        <a href="#solutions">Ways to Help</a>
+        <a href="#pledge">Impact Tracker</a>
+        <a href="#quiz" class="nav-cta">Quick Check</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Environmental Literacy &amp; Action Guide</p>
+          <h1>Understand the roots of pollution—and how we reverse it.</h1>
+          <p class="lead">
+            Pollution isn’t just smog in big cities or plastic on a beach. It is the
+            everyday buildup of harmful substances and energy in our air, water, soil,
+            and skies. Learn what drives it, why protecting our environment saves lives,
+            and the practical steps that make a measurable difference.
+          </p>
+          <div class="hero-actions">
+            <a href="#causes" class="btn btn-primary">Explore the Causes</a>
+            <a href="#pledge" class="btn btn-secondary">Build Your Action Plan</a>
+          </div>
+          <dl class="hero-stats" aria-label="Key global pollution facts">
+            <div class="stat-item">
+              <dt>Air Quality</dt>
+              <dd><strong>99%</strong> of people breathe air exceeding WHO guideline limits</dd>
+            </div>
+            <div class="stat-item">
+              <dt>Plastic Waste</dt>
+              <dd><strong>11M+</strong> metric tons of plastic enter oceans each year</dd>
+            </div>
+            <div class="stat-item">
+              <dt>Health Link</dt>
+              <dd><strong>~9M</strong> premature deaths annually linked to all pollution</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <div class="ecosystem-card">
+            <svg viewBox="0 0 420 420" class="ecosystem-svg">
+              <defs>
+                <linearGradient id="skyGrad" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#DCEEE6" />
+                  <stop offset="100%" stop-color="#F7F6F2" />
+                </linearGradient>
+                <linearGradient id="waterGrad" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stop-color="#2D6A73" />
+                  <stop offset="100%" stop-color="#16302B" />
+                </linearGradient>
+              </defs>
+              <rect x="16" y="16" width="388" height="388" rx="32" fill="url(#skyGrad)" />
+              <!-- Sun / Clean Energy -->
+              <circle cx="315" cy="95" r="34" fill="#E9B44C" opacity="0.9" />
+              <circle cx="315" cy="95" r="48" stroke="#E9B44C" stroke-width="2" stroke-dasharray="6 6" opacity="0.6" />
+              <!-- Hills -->
+              <path d="M16 265 Q120 190 230 250 T404 240 L404 330 L16 330 Z" fill="#88B093" />
+              <path d="M16 285 Q145 235 280 280 T404 275 L404 350 L16 350 Z" fill="#4A7C59" />
+              <!-- Clean River -->
+              <path d="M16 320 Q130 300 220 330 T404 315 L404 372 Q404 404 372 404 L48 404 Q16 404 16 372 Z" fill="url(#waterGrad)" />
+              <path d="M70 355 Q135 344 195 358" stroke="#9DD1D5" stroke-width="3" stroke-linecap="round" fill="none" />
+              <path d="M235 372 Q300 360 355 372" stroke="#9DD1D5" stroke-width="3" stroke-linecap="round" fill="none" />
+              <!-- Wind Turbines -->
+              <g stroke="#16302B" stroke-width="3" stroke-linecap="round">
+                <line x1="115" y1="150" x2="115" y2="238" />
+                <line x1="115" y1="150" x2="90" y2="128" />
+                <line x1="115" y1="150" x2="145" y2="138" />
+                <line x1="115" y1="150" x2="113" y2="184" />
+              </g>
+              <g stroke="#16302B" stroke-width="2.5" stroke-linecap="round">
+                <line x1="185" y1="175" x2="185" y2="245" />
+                <line x1="185" y1="175" x2="166" y2="158" />
+                <line x1="185" y1="175" x2="207" y2="165" />
+                <line x1="185" y1="175" x2="184" y2="200" />
+              </g>
+              <!-- Trees -->
+              <g>
+                <rect x="291" y="238" width="8" height="28" rx="3" fill="#5D4037" />
+                <circle cx="295" cy="222" r="24" fill="#2A573B" />
+                <rect x="336" y="246" width="7" height="24" rx="3" fill="#5D4037" />
+                <circle cx="339" cy="233" r="19" fill="#376E4A" />
+              </g>
+              <!-- Floating Callout Pills -->
+              <g transform="translate(36, 46)">
+                <rect width="146" height="38" rx="19" fill="#FFFFFF" opacity="0.95" />
+                <circle cx="20" cy="19" r="6" fill="#4A7C59" />
+                <text x="35" y="24" font-family="Plus Jakarta Sans, sans-serif" font-size="13" font-weight="600" fill="#16302B">Clean Air &amp; Wind</text>
+              </g>
+              <g transform="translate(220, 152)">
+                <rect width="160" height="38" rx="19" fill="#FFFFFF" opacity="0.95" />
+                <circle cx="20" cy="19" r="6" fill="#D97736" />
+                <text x="35" y="24" font-family="Plus Jakarta Sans, sans-serif" font-size="13" font-weight="600" fill="#16302B">Living Ecosystems</text>
+              </g>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 1: Causes of Pollution -->
+    <section class="section" id="causes">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">01 / The Root Causes</p>
+          <h2>What actually causes pollution?</h2>
+          <p>
+            Pollution happens when human activities release contaminants faster than nature
+            can disperse, dilute, or break them down. Select a category below to examine
+            its primary drivers, invisible sources, and common pollutants.
+          </p>
+        </div>
+
+        <div class="cause-tabs" role="tablist" aria-label="Pollution categories">
+          <button class="tab-btn active" role="tab" aria-selected="true" data-cause="air">
+            Air Pollution
+          </button>
+          <button class="tab-btn" role="tab" aria-selected="false" data-cause="water">
+            Water Pollution
+          </button>
+          <button class="tab-btn" role="tab" aria-selected="false" data-cause="soil">
+            Soil &amp; Plastic
+          </button>
+          <button class="tab-btn" role="tab" aria-selected="false" data-cause="noise">
+            Noise &amp; Light
+          </button>
+        </div>
+
+        <div class="cause-panel" id="cause-panel" role="tabpanel" aria-live="polite">
+          <!-- Populated dynamically and initialized with Air Pollution fallback -->
+          <div class="cause-overview">
+            <div class="cause-badge" id="cause-badge">Atmosphere</div>
+            <h3 id="cause-title">Air Pollution</h3>
+            <p id="cause-summary">
+              Driven primarily by burning fossil fuels for electricity, heat, and transport,
+              alongside industrial exhaust, wildfires, and agricultural ammonia.
+            </p>
+            <div class="pollutant-chips" id="cause-pollutants" aria-label="Key pollutants">
+              <span class="chip">PM2.5 &amp; PM10</span>
+              <span class="chip">Nitrogen Oxides (NOx)</span>
+              <span class="chip">Sulfur Dioxide (SO2)</span>
+              <span class="chip">Ground-level Ozone</span>
+            </div>
+          </div>
+
+          <div class="cause-details-grid" id="cause-drivers">
+            <article class="detail-card">
+              <h4>Fossil Fuel Combustion</h4>
+              <p>Coal and gas power plants plus diesel/petrol engines emit fine soot (PM2.5) and acidic gases that travel hundreds of miles.</p>
+            </article>
+            <article class="detail-card">
+              <h4>Industrial Manufacturing</h4>
+              <p>Cement kilns, refineries, and chemical plants release volatile organic compounds (VOCs) and heavy-metal particulates.</p>
+            </article>
+            <article class="detail-card">
+              <h4>Indoor Cooking &amp; Heating</h4>
+              <p>Solid fuels, poorly vented stoves, and synthetic solvents create concentrated indoor air pollution affecting billions daily.</p>
+            </article>
+            <article class="detail-card">
+              <h4>Agriculture &amp; Waste Burning</h4>
+              <p>Fertilizer volatilization emits ammonia, while open burning of crop residue or trash releases toxic dioxins and black carbon.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: Why We Need to Stop Pollution -->
+    <section class="section section-tinted" id="why-it-matters">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">02 / Why It Matters</p>
+          <h2>Why we urgently need to stop pollution</h2>
+          <p>
+            Saving our environment from pollution isn’t merely an aesthetic goal—it is a
+            foundation for human survival, clean food systems, biodiversity, and economic stability.
+          </p>
+        </div>
+
+        <div class="impact-layout">
+          <div class="impact-selector" role="tablist" aria-label="Impact areas">
+            <button class="impact-tab active" role="tab" aria-selected="true" data-impact="health">
+              <span class="impact-num">01</span>
+              <span>
+                <strong>Human Health &amp; Longevity</strong>
+                <small>Lungs, heart, brain, and early childhood development</small>
+              </span>
+            </button>
+            <button class="impact-tab" role="tab" aria-selected="false" data-impact="ecosystems">
+              <span class="impact-num">02</span>
+              <span>
+                <strong>Wildlife &amp; Food Chains</strong>
+                <small>Pollinators, aquatic dead zones, and bioaccumulation</small>
+              </span>
+            </button>
+            <button class="impact-tab" role="tab" aria-selected="false" data-impact="climate">
+              <span class="impact-num">03</span>
+              <span>
+                <strong>Climate &amp; Water Security</strong>
+                <small>Warming feedback loops, acid rain, and safe aquifers</small>
+              </span>
+            </button>
+            <button class="impact-tab" role="tab" aria-selected="false" data-impact="economy">
+              <span class="impact-num">04</span>
+              <span>
+                <strong>Economy &amp; Fairness</strong>
+                <small>Healthcare costs, crop yields, and environmental justice</small>
+              </span>
+            </button>
+          </div>
+
+          <div class="impact-detail-card" id="impact-detail" aria-live="polite">
+            <span class="impact-kicker" id="impact-kicker">Public Health Imperative</span>
+            <h3 id="impact-title">Clean air and water are our first line of medicine</h3>
+            <p id="impact-body">
+              Microscopic PM2.5 particles cross straight from the lungs into the bloodstream,
+              increasing risks of stroke, heart disease, asthma, and cognitive decline.
+              Meanwhile, heavy metals and microplastics contaminate drinking water and staple
+              crops, disproportionately harming children and pregnant mothers.
+            </p>
+            <div class="impact-metrics" id="impact-metrics">
+              <div class="metric-box">
+                <div class="metric-header">
+                  <span>Preventable respiratory &amp; cardiovascular burden</span>
+                  <strong>High</strong>
+                </div>
+                <div class="meter"><span style="width: 88%"></span></div>
+              </div>
+              <div class="metric-box">
+                <div class="metric-header">
+                  <span>Return on investment when air standards tighten</span>
+                  <strong>30:1 benefit</strong>
+                </div>
+                <div class="meter meter-green"><span style="width: 92%"></span></div>
+              </div>
+            </div>
+            <blockquote class="impact-takeaway" id="impact-takeaway">
+              When cities cut particulate pollution by even 20%, emergency asthma visits drop within months—showing how fast nature and human health recover once emissions fall.
+            </blockquote>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Ways to Stop & Reduce Pollution -->
+    <section class="section" id="solutions">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">03 / Proven Solutions</p>
+          <h2>Practical ways to prevent and reduce pollution</h2>
+          <p>
+            Stopping pollution works best when daily habits pair with smarter home choices
+            and systemic community action. Filter actions by where you can make an impact.
+          </p>
+        </div>
+
+        <div class="filter-bar" role="group" aria-label="Filter solutions by category">
+          <button class="filter-btn active" data-filter="all">All Ways</button>
+          <button class="filter-btn" data-filter="daily">Daily Habits</button>
+          <button class="filter-btn" data-filter="home">Home &amp; Energy</button>
+          <button class="filter-btn" data-filter="community">Community &amp; Policy</button>
+        </div>
+
+        <div class="solutions-grid" id="solutions-grid">
+          <article class="solution-card" data-category="daily">
+            <div class="card-top">
+              <span class="tag tag-daily">Daily Habits</span>
+              <span class="effort">Quick Win</span>
+            </div>
+            <h3>Rethink Short Trips</h3>
+            <p>
+              Walk, cycle, carpool, or use public transit for errands under 5 km. Cold
+              car engines emit the highest rate of pollutants in the first few minutes of driving.
+            </p>
+            <p class="card-impact"><strong>Cuts:</strong> Tailpipe NOx, PM2.5 &amp; tire microplastics</p>
+          </article>
+
+          <article class="solution-card" data-category="daily">
+            <div class="card-top">
+              <span class="tag tag-daily">Daily Habits</span>
+              <span class="effort">Quick Win</span>
+            </div>
+            <h3>Eliminate Single-Use Plastics</h3>
+            <p>
+              Keep a reusable bottle, coffee cup, and cloth tote handy, and choose loose
+              produce or refillable household staples over multi-layer plastic packaging.
+            </p>
+            <p class="card-impact"><strong>Cuts:</strong> Ocean plastic &amp; microplastic shedding</p>
+          </article>
+
+          <article class="solution-card" data-category="home">
+            <div class="card-top">
+              <span class="tag tag-home">Home &amp; Energy</span>
+              <span class="effort">Medium Shift</span>
+            </div>
+            <h3>Electrify Heating &amp; Cooking</h3>
+            <p>
+              Transitioning from gas stoves, oil boilers, or wood fires to induction cooktops
+              and heat pumps removes indoor nitrogen dioxide and outdoor soot.
+            </p>
+            <p class="card-impact"><strong>Cuts:</strong> Indoor air toxins &amp; fossil emissions</p>
+          </article>
+
+          <article class="solution-card" data-category="home">
+            <div class="card-top">
+              <span class="tag tag-home">Home &amp; Energy</span>
+              <span class="effort">Quick Win</span>
+            </div>
+            <h3>Switch to Clean Electricity &amp; Efficiency</h3>
+            <p>
+              Seal drafty windows, use LED lighting, wash clothes in cold water, and enroll
+              in a community solar or green utility plan to cut power-plant demand.
+            </p>
+            <p class="card-impact"><strong>Cuts:</strong> Coal/gas plant sulfur &amp; mercury emissions</p>
+          </article>
+
+          <article class="solution-card" data-category="daily">
+            <div class="card-top">
+              <span class="tag tag-daily">Daily Habits</span>
+              <span class="effort">Medium Shift</span>
+            </div>
+            <h3>Compost Food &amp; Curb Food Waste</h3>
+            <p>
+              Plan meals before shopping and compost organic scraps. Food buried in landfills
+              decomposes without oxygen, creating methane and toxic landfill leachate.
+            </p>
+            <p class="card-impact"><strong>Cuts:</strong> Landfill methane &amp; groundwater leachate</p>
+          </article>
+
+          <article class="solution-card" data-category="home">
+            <div class="card-top">
+              <span class="tag tag-home">Home &amp; Energy</span>
+              <span class="effort">Quick Win</span>
+            </div>
+            <h3>Protect Drains &amp; Waterways</h3>
+            <p>
+              Never flush medications, cooking oil, paints, or wet wipes. Choose biodegradable,
+              phosphate-free detergents and capture synthetic microfibers in laundry filters.
+            </p>
+            <p class="card-impact"><strong>Cuts:</strong> Chemical runoff &amp; waterway eutrophication</p>
+          </article>
+
+          <article class="solution-card" data-category="community">
+            <div class="card-top">
+              <span class="tag tag-community">Community &amp; Policy</span>
+              <span class="effort">High Leverage</span>
+            </div>
+            <h3>Back Clean Transit &amp; Green Buffers</h3>
+            <p>
+              Support local bike lanes, electric buses, urban tree canopies, and wetland
+              restoration—trees and wetlands naturally filter airborne dust and stormwater runoff.
+            </p>
+            <p class="card-impact"><strong>Cuts:</strong> City-wide smog, runoff &amp; urban heat</p>
+          </article>
+
+          <article class="solution-card" data-category="community">
+            <div class="card-top">
+              <span class="tag tag-community">Community &amp; Policy</span>
+              <span class="effort">High Leverage</span>
+            </div>
+            <h3>Demand Extended Producer Responsibility</h3>
+            <p>
+              Vote and advocate for laws requiring manufacturers to fund recycling, eliminate
+              toxic PFAS "forever chemicals," and enforce strict industrial emission caps.
+            </p>
+            <p class="card-impact"><strong>Cuts:</strong> Systemic industrial waste at the source</p>
+          </article>
+
+          <article class="solution-card" data-category="home">
+            <div class="card-top">
+              <span class="tag tag-home">Home &amp; Energy</span>
+              <span class="effort">Quick Win</span>
+            </div>
+            <h3>Shield Outdoor Lights &amp; Lower Noise</h3>
+            <p>
+              Use warm-color (≤2700K) downward-shielded motion lights at night to protect
+              migrating birds and insects, and prefer quiet electric yard tools over 2-stroke gas blowers.
+            </p>
+            <p class="card-impact"><strong>Cuts:</strong> Light pollution, noise &amp; small-engine exhaust</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: Interactive Personal Pledge & Impact Tracker -->
+    <section class="section section-tinted" id="pledge">
+      <div class="container">
+        <div class="pledge-wrapper">
+          <div class="pledge-list-col">
+            <p class="eyebrow">04 / Your Action Tracker</p>
+            <h2>Build your pollution-reduction plan</h2>
+            <p class="pledge-intro">
+              Check the realistic steps you are willing to adopt this month to estimate your
+              annual environmental impact.
+            </p>
+
+            <ul class="pledge-checklist" id="pledge-list">
+              <li>
+                <label class="pledge-item">
+                  <input type="checkbox" data-co2="320" data-plastic="180" data-water="1200" />
+                  <span>
+                    <strong>Replace 2 car trips/week with walking, biking, or transit</strong>
+                    <small>Saves ~320 kg CO₂e and reduces brake/tire dust</small>
+                  </span>
+                </label>
+              </li>
+              <li>
+                <label class="pledge-item">
+                  <input type="checkbox" data-co2="45" data-plastic="365" data-water="400" />
+                  <span>
+                    <strong>Ditch single-use bottles, cups, and plastic checkout bags</strong>
+                    <small>Prevents ~365 plastic items/year from entering waste streams</small>
+                  </span>
+                </label>
+              </li>
+              <li>
+                <label class="pledge-item">
+                  <input type="checkbox" data-co2="190" data-plastic="25" data-water="2200" />
+                  <span>
+                    <strong>Compost kitchen scraps &amp; halve household food waste</strong>
+                    <small>Cuts landfill methane (~190 kg CO₂e) and agricultural water waste</small>
+                  </span>
+                </label>
+              </li>
+              <li>
+                <label class="pledge-item">
+                  <input type="checkbox" data-co2="450" data-plastic="0" data-water="900" />
+                  <span>
+                    <strong>Shift home electricity to a clean/renewable tariff or solar</strong>
+                    <small>Displaces ~450+ kg of fossil generation pollutants annually</small>
+                  </span>
+                </label>
+              </li>
+              <li>
+                <label class="pledge-item">
+                  <input type="checkbox" data-co2="35" data-plastic="140" data-water="1800" />
+                  <span>
+                    <strong>Wash synthetic clothes in cold water with a microfiber filter</strong>
+                    <small>Protects rivers from microfibers and saves heating energy</small>
+                  </span>
+                </label>
+              </li>
+              <li>
+                <label class="pledge-item">
+                  <input type="checkbox" data-co2="120" data-plastic="80" data-water="600" />
+                  <span>
+                    <strong>Repair electronics &amp; buy secondhand before buying new</strong>
+                    <small>Avoids mining, manufacturing runoff, and toxic e-waste</small>
+                  </span>
+                </label>
+              </li>
+            </ul>
+          </div>
+
+          <aside class="pledge-summary-card" aria-live="polite">
+            <h3>Estimated Annual Impact</h3>
+            <p class="summary-subtitle" id="pledge-status">
+              Select actions on the left to calculate your personalized contribution.
+            </p>
+
+            <div class="summary-metrics">
+              <div class="summary-stat">
+                <span class="stat-label">Air Emissions Avoided</span>
+                <strong class="stat-value"><span id="total-co2">0</span> kg CO₂e</strong>
+              </div>
+              <div class="summary-stat">
+                <span class="stat-label">Plastic Items Prevented</span>
+                <strong class="stat-value"><span id="total-plastic">0</span> items</strong>
+              </div>
+              <div class="summary-stat">
+                <span class="stat-label">Clean Water Preserved</span>
+                <strong class="stat-value"><span id="total-water">0</span> liters</strong>
+              </div>
+            </div>
+
+            <div class="progress-wrap">
+              <div class="progress-label">
+                <span>Action Momentum</span>
+                <span id="pledge-count">0 / 6 selected</span>
+              </div>
+              <div class="meter meter-green">
+                <span id="pledge-bar" style="width: 0%"></span>
+              </div>
+            </div>
+
+            <div class="summary-actions">
+              <button type="button" class="btn btn-primary btn-full" id="select-all-pledges">
+                Select All Starter Steps
+              </button>
+              <button type="button" class="btn btn-ghost btn-full" id="reset-pledges">
+                Reset Selection
+              </button>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: Quick Knowledge Check -->
+    <section class="section" id="quiz">
+      <div class="container quiz-container">
+        <div class="section-header centered">
+          <p class="eyebrow">05 / Quick Check</p>
+          <h2>Test your pollution IQ</h2>
+          <p>
+            Four quick questions to reinforce the most surprising facts about pollution
+            causes, impacts, and solutions.
+          </p>
+        </div>
+
+        <div class="quiz-card" id="quiz-card">
+          <div class="quiz-meta">
+            <span id="quiz-progress">Question 1 of 4</span>
+            <span id="quiz-score">Score: 0</span>
+          </div>
+          <h3 id="quiz-question">Loading question...</h3>
+          <div class="quiz-options" id="quiz-options"></div>
+          <div class="quiz-feedback hidden" id="quiz-feedback">
+            <p id="quiz-explanation"></p>
+            <button type="button" class="btn btn-primary" id="quiz-next">Next Question</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <p class="footer-brand">ClearEarth</p>
+        <p class="footer-note">
+          Educational resource designed to make the science of pollution—and our power
+          to prevent it—clear, practical, and hopeful.
+        </p>
+      </div>
+      <div class="footer-links">
+        <a href="#causes">Causes</a>
+        <a href="#why-it-matters">Why It Matters</a>
+        <a href="#solutions">Ways to Help</a>
+        <a href="#pledge">Impact Tracker</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
